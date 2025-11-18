@@ -1,0 +1,95 @@
+[
+    {
+        "id": 1,
+        "category": "Batsmen",
+        "country" : "Bangladesh",
+        "name": "Ross Taylor",
+        "price": 100000,
+        "hand_bats": "Left-Hand-Bat",
+        "hand_bat": "Left-Hand-Bat",
+        "img": "https://i.ibb.co.com/WzhJNDz/tamim-iqbal.jpg"
+      },
+    {
+        "id": 2,
+        "category": "Batsmen",
+        "country" : "New Zeleand",
+        "name": "Ross Taylor",
+        "price": 150000,
+        "hand_bats": "Left-Hand-Bat",
+        "hand_bat": "Left-Hand-Bat",
+        "img": "https://i.ibb.co.com/wJ77VQH/Ross-Taylor.jpg"
+      },
+    {
+        "id": 3,
+        "category": "Batsmen",
+        "name": "Kane Williamson",
+        "country" : "New Zeleand",
+        "price": 200000,
+        "hand_bat":"Right-Hand-Bat" ,
+        "ratings": 4,
+        "img": "https://i.ibb.co.com/KLKZHVg/Kane-Williamson.jpg"
+      },
+    {
+        "id": 4,
+        "category": "Batsmen",
+        "name": "Rohid Sharma",
+        "country" : "India",
+        "price": 33,
+        "hand_bat": "Right-Hand-bat",
+        "ratings": 150000,
+        "ratingsCount": 62,
+        "img": "https://i.ibb.co.com/hD440LM/rogit.jpg"
+      },
+    {
+        "id": 5,
+        "category": "Batsmen",
+        "country" : "England",
+        "name": "Ban Stock",
+        "price": 200000,
+        "hand_bat": "Left-Hand-Bat" ,
+        "ratings": 4,
+        "img": "https://i.ibb.co.com/0ysK56K/ben-stock.jpg"
+      },
+    {
+        "id": 6,
+        "country" : "England",
+        "category": "All-Rounder",
+        "name": "Moin Ali",
+        "price": 700000,
+        "hand_bat":"Left-Handr" ,
+        "ratings": 4,
+        "ratingsCount": 62,
+        "img": "https://i.ibb.co.com/Fxy470K/moinali.jpg"
+      },
+    {
+        "id": 7,
+        "country": "Austrolia",
+        "category": "Batsmen",
+        "name": "Maxweel",
+        "price": 300000,
+        "hand_bat":"Left-Hand-Bat",
+        "ratings": 4,
+        "img": "https://i.ibb.co.com/zJ6Q5ZG/mexWell.jpg"
+      },
+    {
+        "id": 8,
+        "category": "Batsmen",
+        "country": "India",
+        "name": "Virat Kholi",
+        "price": 300000,
+        "hand_bat": "Left-Hand-Bat",
+        "ratings": 4,
+        "img": "https://i.ibb.co.com/GHYRZs2/virat.jpg"
+      },
+    {
+        "id": 9,
+        "country": "Bangladesh",
+        "category": "Bolwer",
+        "name": "Mustafizur Rahman",
+        "price": 250000,
+        "hand_bat": "Left-Hand-Bolwer",
+        "ratings": 4,
+        "img": "https://i.ibb.co.com/88PCKkS/fizz.jpg"
+      }
+]
+
